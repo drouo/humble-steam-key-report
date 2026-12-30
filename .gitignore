@@ -1,0 +1,9 @@
+.steam-key-report/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.csv
+.*cookies
+*.log
+.env
